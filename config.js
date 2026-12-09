@@ -62,7 +62,7 @@ window.CONFIG = {
   pix: {
     ativo: true,
     chave: "70282348190",
-    posicao: {"left":23.956549520766774,"top":65.38089843713306,"width":53.32267434604633,"height":4.977906573192977}
+    posicao: {"left":26.00127795527157,"top":67.912540450496,"width":46.370594548722046,"height":4.402532590200468}
   },
 
   // ----- TEXTOS DOS BOTÕES -----------------------------------------------
@@ -89,7 +89,7 @@ window.CONFIG = {
   // mostrarTexto: true mostra “Voltar”; false deixa apenas a área clicável.
   // A posição pode ser alterada no editor ?editor=1.
   botoesVoltar: {
-    presentes: { mostrarTexto:false, posicao: {"left":20.928453224840254,"top":88.54823732456015,"width":57.86260732827476,"height":5.038211905244149} },
+    presentes: { mostrarTexto:false, posicao: {"left":21.337408271765174,"top":89.12361130755265,"width":55.20446972344249,"height":4.5779197424583336} },
     dresscode: { mostrarTexto:false, posicao: {"left":21.080191693290733,"top":81.93728457825472,"width":58.44088520866614,"height":4.504024132415383} },
     manual: { mostrarTexto:false, posicao: {"left":20.671236646365813,"top":80.21115823952208,"width":58.64535493210863,"height":4.73418118819609} }
   },
